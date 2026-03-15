@@ -35,9 +35,6 @@ A full-stack AI-powered study companion that turns your uploaded study material 
 
 ## 🖥️ Screenshots
 
-### 🏠 Homepage
-> Animated particle network background with smooth transition into the app
-
 ### 📚 Subject Rooms
 > Each subject (Physics, Maths, Chemistry…) has its own independent chat, notes and history
 
@@ -57,7 +54,7 @@ intellichat/
 │   └── index.html          # Full frontend — single file SPA
 ├── server.js               # Express backend
 ├── uploads/                # Temp multer directory (auto-created)
-├── .env                    # API keys (not committed)
+├
 ├── .env.example            # Template for environment variables
 └── package.json
 ```
@@ -249,17 +246,3 @@ Pull requests are welcome! For major changes, please open an issue first to disc
 5. Open a pull request
 
 ---
-
-## 📄 License
-
-This project is licensed under the MIT License — see the [LICENSE](LICENSE) file for details.
-
----
-
-<div align="center">
-
-Built with ❤️ using Node.js + OpenAI GPT
-
-⭐ **Star this repo if IntelliChat helped you study smarter!**
-
-</div>
